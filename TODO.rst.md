@@ -15,11 +15,13 @@ CMake
 - Option Use_VTK is only visible in Toggle CMake mode
 - Modify tests/CMakeLists.txt for comparing the non nested models NNa1, NNb1 and NNc1 when the user did not specify (USE_VTK). (( These non-nested models are run but not compared with analytical solutions (due to the architecture of the file tests/CMakeLists.txt) ))
 - In tests/CMakeLists.txt: Making EPS parameter (tolerance) smaller when the geometry precision increases (Head1, Head2, Head3), so that less tests will be supposed to fail, and more accurate tests for bigger problems.
+- Solve CMake warnings at configuration step
 
 Cpp
 ---
 - Decide wheather or not we keep vertex normals associated to vertices (memory expense ?).
 - tools/make_nerve.cpp check if it works and gives the same results as before.
+- Solve compiler warnings
 
 Files
 -----
