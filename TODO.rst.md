@@ -13,7 +13,7 @@ CMake
 -----
 - Modify tests/CMakeLists.txt for comparing the non nested models NNa1, NNb1 and NNc1 when the user did not specify (USE_VTK). (( These non-nested models are run but not compared with analytical solutions (due to the architecture of the file tests/CMakeLists.txt) ))
 - In tests/CMakeLists.txt: Making EPS parameter (tolerance) smaller when the geometry precision increases (Head1, Head2, Head3), so that less tests will be supposed to fail, and more accurate tests for bigger problems.
-- Solve CMake warnings at configuration step
+- Solve CMake warnings at configuration step, such as CPack.cmake included twice (clapack/CMakeLists.txt)
 
 Cpp
 ---
