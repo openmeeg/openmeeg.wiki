@@ -17,27 +17,12 @@ CMake
 
 Cpp
 ---
-- Decide wheather or not we keep vertex normals associated to vertices (memory expense ?).
+- Decide weather or not we keep vertex normals associated to vertices (memory expense ?).
 - tools/make_nerve.cpp check if it works and gives the same results as before.
 - Solve compiler warnings
 
 Files
 -----
-- src/inversers.h has been deleted since we decided to drop the inverse problem part in OpenMEEG. 
-  Mistake: the GMres solver has been deleted, it might be useful for very very large adjoint problem. (see src/gain.h:79)
-
-- license: it is written: 
-"
-The OpenMEEG software is a C++ package for solving the forward/inverse
-problems of electroencephalography and magnetoencephalography.
-"
-change into
-"
-The OpenMEEG software is a C++ package for solving the forward
-problems of electroencephalography and magnetoencephalography.
-"
-since inverse part has been removed.
-
 - check the tests/initialTest/Head1* matrices which may contain small errors. (I(Emmanuel) generated those before correcting a bug in operators).
 
 Continuous integration
