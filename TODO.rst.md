@@ -8,6 +8,17 @@ Major:
 
 Minor:
 ======
+Third-party
+-----------
+- Fieldtrip: le binding openmeeg fieldtrip est de nouveau opérationnel par contre le code actuel renvoit des mauvais résultats sur la démo alors que la branch release-2.2 donne les bons et passe les tests fieldtrip :(
+pour tester il suffit de lancer: 
+ testOpenMEEGeeg.m 
+ openmeeg_meg_leadfield_example.m
+ ou
+ openmeeg_eeg_leadfield_example.m
+
+ qq peut repoduire le pb?
+
 
 CMake
 -----
@@ -17,7 +28,7 @@ CMake
 
 Cpp
 ---
-- Decide weather or not we keep vertex normals associated to vertices (memory expense ?).
+- Decide whether or not we keep vertex normals associated to vertices (memory expense ?).
 - tools/make_nerve.cpp check if it works and gives the same results as before.
 - Solve compiler warnings
 
